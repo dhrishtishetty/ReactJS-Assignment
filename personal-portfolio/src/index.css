@@ -1,0 +1,48 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  background-color: #FAF3E1;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+  padding-left: 100px;
+}
+
+button {
+  border-radius: 8px;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  cursor: pointer;
+  transition: border-color 0.25s;
+  border: 1px solid #280905;
+  background-color: #E6501B;
+}
+
+h1 {
+  color: #E6501B;
+}
+
+h3 {
+  color: #740A03;
+}
+
+p, li {
+  color: #C3110C;
+}
+
+.navLink {
+  color: #280905;
+  text-decoration: none;
+}
+
+.navLink:hover {
+  color: #E6501B;
+}
